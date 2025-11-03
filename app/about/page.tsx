@@ -11,7 +11,7 @@ export default function AboutPage() {
             <img
               src="api.jpg"
               className="card-img-top"
-              alt="Project 1"
+              alt="API Stock Photo"
             />
             <div className="card-body">
               <h5 className="card-title">Pembuatan API</h5>
@@ -31,7 +31,7 @@ export default function AboutPage() {
             <img
               src="bird.jpg"
               className="card-img-top"
-              alt="Project 2"
+              alt="Bird Stock Photo"
             />
             <div className="card-body">
               <h5 className="card-title">Laporan Analisis Data</h5>
@@ -51,7 +51,7 @@ export default function AboutPage() {
             <img
               src="spelling.jpg"
               className="card-img-top"
-              alt="Project 3"
+              alt="Texting Stock Photo"
             />
             <div className="card-body">
               <h5 className="card-title">Pembuatan Program Pengecekan Ejaan</h5>
